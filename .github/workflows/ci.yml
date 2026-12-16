@@ -45,7 +45,8 @@ jobs:
 
   previews:
     name: previews & build
-    runs-on: ubuntu-latest
+    # Playwright's Chromium does not install on ubuntu-latest (26.04) yet.
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
 
